@@ -1,5 +1,5 @@
 {
- "key": "db921c80",
+ "key": "a642103d",
  "stars": 12,
  "contributions": 115,
  "repos": 9,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 4
  },
  "pins": [],
