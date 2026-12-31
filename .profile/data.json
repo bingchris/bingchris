@@ -1,5 +1,5 @@
 {
- "key": "df1299ae",
+ "key": "9a9c76f",
  "stars": 12,
  "contributions": 109,
  "repos": 9,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
